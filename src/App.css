@@ -4,9 +4,16 @@
   box-sizing: border-box;
 }
 
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
 body {
   margin: 0;
-  background: #e9e9ee;
+  background: #fff;
   font-family: "Roboto", Arial, sans-serif;
   color: #333;
 }
@@ -14,17 +21,18 @@ body {
 .pages {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  gap: 24px;
-  padding: 24px 0;
+  align-items: stretch;
+  width: 100%;
+  gap: 0;
+  padding: 0;
 }
 
 .page {
   position: relative;
-  width: 794px;
-  min-height: 1000px;
+  width: 100%;
+  min-height: 100vh;
   background: #fff;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+  box-shadow: none;
   padding-bottom: 40px;
 }
 
@@ -136,7 +144,7 @@ body {
 }
 
 .services {
-  width: 680px;
+  width: 90%;
   margin: 0 auto;
   border-collapse: collapse;
   font-size: 10px;
@@ -166,7 +174,7 @@ body {
 
 .total-row {
   display: flex;
-  width: 680px;
+  width: 90%;
   margin: 28px auto 0;
   font-size: 11px;
   font-weight: 700;
